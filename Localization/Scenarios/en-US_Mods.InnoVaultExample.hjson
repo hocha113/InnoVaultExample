@@ -1,0 +1,11 @@
+Scenarios: {
+	DemoScenario: {
+		Terrain: Laying the demo scenario's ground
+		DepartureCountdown: "{0} wants to return to the main world. Leaving in {1} seconds; use a recall item or /vaultdebug scenario home to leave right away ({2}/{3} ready)"
+	}
+
+	DemoArena: {
+		NotInside: Only a player standing inside the arena bounds can start or stop it
+		Rejected: The server rejected the arena request: {0}
+	}
+}

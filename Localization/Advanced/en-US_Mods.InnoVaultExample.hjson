@@ -17,6 +17,20 @@ Items: {
 			'''
 	}
 
+	SkyRuler: {
+		DisplayName: Sky Ruler
+		Tooltip:
+			'''
+			On use, paints a band, a row of vertical lines and a box around you into the background; use it again for the next mode
+			The modes are: farthest slice (cyan, mountains draw over it), final slice (violet, covers every background layer), off
+			The underworld background's own set of slices is painted orange
+			'''
+		Mode0: Sky Ruler: off
+		Mode1: Sky Ruler: drawing in the farthest slice
+		Mode2: Sky Ruler: drawing in the final slice
+		Unavailable: The sky stage is unavailable, see the log
+	}
+
 	ToolboxBench: {
 		DisplayName: Toolbox Bench
 		Tooltip:
@@ -37,6 +51,11 @@ DemoCatalog: {
 		ScreenPulse: {
 			Name: Render Pipeline: Screen Pulse
 			HowToTry: Use the Pulse Charm and watch the violet tint plus the outward echo zoom; it ends by itself after about 2.5 seconds and costs nothing while idle
+		}
+
+		SkyStage: {
+			Name: Render Pipeline: Sky Stage
+			HowToTry: Use the Sky Ruler on the surface: the cyan band of the first mode is hidden behind the mountains, the violet band of the second mode covers them, and the box stays around you at any zoom. Go down to the underworld to see its own set of slices painted orange
 		}
 
 		UtilsBench: {

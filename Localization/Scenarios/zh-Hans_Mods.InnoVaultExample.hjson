@@ -1,0 +1,11 @@
+Scenarios: {
+	DemoScenario: {
+		Terrain: 正在铺设演示场景的地面
+		DepartureCountdown: "{0} 想返回主世界，{1} 秒后出发；其他玩家使用回城物品或 /vaultdebug scenario home 可以立即出发（已就绪 {2}/{3}）"
+	}
+
+	DemoArena: {
+		NotInside: 只有站在竞技场范围里的玩家才能开始或结束它
+		Rejected: 竞技场请求被服务器拒绝：{0}
+	}
+}
